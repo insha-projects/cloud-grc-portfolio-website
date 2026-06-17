@@ -265,7 +265,7 @@ function App() {
       </section>
 
       {/* ==================== EXPERIENCE ==================== */}
-      <section id="experience" className="py-20 px-4 sm:px-6">
+      <section id="experience" className="py-20 px-4 sm:px-6 bg-[#081827]">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl font-bold mb-2">Experience</h2>
           <div className="w-12 h-1 bg-red-500 rounded mb-8"></div>
@@ -336,7 +336,7 @@ function App() {
       </section>
 
       {/* ==================== SKILLS ==================== */}
-      <section id="skills" className="py-20 px-4 sm:px-6">
+      <section id="skills" className="py-20 px-4 sm:px-6 bg-[#081827]">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl font-bold mb-2">Skills</h2>
           <div className="w-12 h-1 bg-red-500 rounded mb-8"></div>
@@ -386,7 +386,7 @@ function App() {
       </section>
 
       {/* ==================== RESUME ==================== */}
-      <section id="resume" className="py-20 px-4 sm:px-6">
+      <section id="resume" className="py-20 px-4 sm:px-6 bg-[#081827]">
         <div className="max-w-6xl mx-auto text-center">
           <h2 className="text-3xl font-bold mb-2">Resume</h2>
           <div className="w-12 h-1 bg-red-500 rounded mb-8 mx-auto"></div>
@@ -448,7 +448,7 @@ function App() {
       </section>
 
       {/* ==================== FOOTER ==================== */}
-      <footer className="py-8 px-4 sm:px-6 border-t border-slate-800">
+      <footer className="py-8 px-4 sm:px-6 border-t border-slate-800 bg-[#081827]">
         <div className="max-w-6xl mx-auto text-center">
           <p className="text-slate-400 text-sm">
             Built with React, Tailwind CSS, GitHub, and AWS Amplify.
