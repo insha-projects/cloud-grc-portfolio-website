@@ -451,7 +451,7 @@ function App() {
       <footer className="py-8 px-4 sm:px-6 border-t border-slate-800 bg-[#081827]">
         <div className="max-w-6xl mx-auto text-center">
           <p className="text-slate-400 text-sm">
-            Built with React, Tailwind CSS, GitHub, and AWS Amplify.
+            Built with React, Tailwind CSS, GitHub, and AWS Amplify. 
           </p>
           <p className="text-slate-500 text-sm mt-2">
             © {new Date().getFullYear()} Insha Dosani. All rights reserved.
