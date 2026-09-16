@@ -7,7 +7,7 @@ const LINKS = {
   github: 'https://github.com/insha-projects/cloud-grc-portfolio',
   linkedin: 'https://www.linkedin.com/in/insha-dosani/',
   email: 'mailto:inshadosani7@gmail.com',      // use "mailto:you@email.com" when ready
-  resume: '/resume.pdf',     // link to your PDF file (e.g. "/resume.pdf")
+  resume: '/resume.pdf',     // link to Your PDF file (e.g. "/resume.pdf")
 }
 
 // Navigation menu items
