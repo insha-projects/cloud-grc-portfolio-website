@@ -25,23 +25,19 @@ const NAV_ITEMS = [
 const EXPERIENCE = [
   {
     title: 'IT Operations Analyst',
-    company: 'Mobile Care',
-    focus: [
-      'POS systems support and troubleshooting',
-      'Endpoint support and user assistance',
-      'Technical documentation and knowledge base updates',
-      'Vendor coordination and IT operations',
-    ],
+    company: 'SS International Inc. — Atlanta, GA',
+    date: 'Feb 2025 – Present',
+    description:
+      'Supporting IT operations, endpoint troubleshooting, access-related workflows, POS systems, SOP documentation, and secure operational processes across business systems.',
+    tags: ['IT Operations', 'Endpoint Support', 'Access Workflows', 'SOP Documentation', 'Security Controls'],
   },
   {
-    title: 'IT Admin Intern',
-    company: 'Maxwell Energy Systems',
-    focus: [
-      'ISO 27001 support and compliance activities',
-      'SOP documentation and internal audit support',
-      'SAP Access Control administration',
-      'Google Workspace and Airtable management',
-    ],
+    title: 'IT Admin & System Support',
+    company: 'Maxwell Energy Systems — Mumbai, India',
+    date: 'May 2023 – Dec 2023',
+    description:
+      'Supported ISO 27001 readiness, access review documentation, ITGC evidence, SAP Access Control activities, SOP creation, and internal compliance tracking.',
+    tags: ['ISO 27001', 'SAP Access Control', 'ITGC', 'Audit Evidence', 'Access Reviews'],
   },
 ]
 
@@ -267,25 +263,33 @@ function App() {
       {/* ==================== EXPERIENCE ==================== */}
       <section id="experience" className="py-20 px-4 sm:px-6 bg-[#081827]">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl font-bold mb-2">Experience</h2>
+          <h2 className="text-4xl sm:text-5xl font-bold tracking-tight mb-3">Experience</h2>
           <div className="w-12 h-1 bg-red-500 rounded mb-8"></div>
 
-          <div className="grid gap-6 md:grid-cols-2">
+          <div className="relative space-y-8 pl-7 sm:pl-12 before:absolute before:left-2 sm:before:left-4 before:top-2 before:bottom-2 before:w-px before:bg-slate-700">
             {EXPERIENCE.map((job) => (
               <div
-                key={job.company}
-                className="bg-slate-800/50 border border-slate-800 rounded-2xl p-6 sm:p-8 hover:border-violet-500/40 hover:shadow-lg hover:shadow-violet-500/5 transition-all"
+                key={job.title}
+                className="relative rounded-xl border border-slate-700/80 bg-slate-800/75 p-5 shadow-lg shadow-black/10 transition-colors hover:border-red-500/50 sm:p-7"
               >
-                <h3 className="text-xl font-semibold text-white mb-1">{job.title}</h3>
-                <p className="text-blue-400 mb-4">{job.company}</p>
-                <ul className="space-y-2">
-                  {job.focus.map((item) => (
-                    <li key={item} className="text-slate-300 text-sm flex items-start gap-2">
-                      <span className="text-violet-400 mt-1">•</span>
-                      {item}
-                    </li>
+                <span className="absolute -left-[2.05rem] top-7 h-3 w-3 rounded-full border-2 border-[#081827] bg-red-500 shadow-[0_0_0_3px_rgba(239,68,68,0.2)] sm:-left-[2.55rem]" aria-hidden="true"></span>
+                <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-6">
+                  <div>
+                    <h3 className="text-xl font-semibold text-white sm:text-2xl">{job.title}</h3>
+                    <p className="mt-1 text-sm font-medium text-red-400">{job.company}</p>
+                  </div>
+                  <span className="w-fit rounded-full border border-red-500/30 bg-red-500/10 px-3 py-1 text-xs font-medium text-red-300 sm:shrink-0">
+                    {job.date}
+                  </span>
+                </div>
+                <p className="mt-5 max-w-3xl text-sm leading-6 text-slate-300">{job.description}</p>
+                <div className="mt-5 flex flex-wrap gap-2">
+                  {job.tags.map((tag) => (
+                    <span key={tag} className="rounded-full border border-slate-600 bg-slate-900/40 px-3 py-1 text-xs text-slate-300">
+                      {tag}
+                    </span>
                   ))}
-                </ul>
+                </div>
               </div>
             ))}
           </div>
