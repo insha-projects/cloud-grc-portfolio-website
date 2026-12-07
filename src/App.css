@@ -36,3 +36,10 @@
 .filters button.selected{box-shadow:inset 0 -3px 0 var(--wine)}
 .contact{border-left:4px solid var(--wine)}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:var(--wine-light)}
+
+/* Contact follows the same open section layout as the rest of the portfolio. */
+.contact{background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:76px 0 45px;color:#F5F7FA}
+.contact h2{font-size:clamp(30px,4vw,45px);letter-spacing:-.045em;line-height:1.16;margin:17px 0 12px}
+.contact .eyebrow,.contact p{color:var(--muted)}
+.contact .actions{margin-top:26px}
+@media(max-width:700px){.contact{padding:50px 0 30px}}
