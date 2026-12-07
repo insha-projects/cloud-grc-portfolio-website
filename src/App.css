@@ -170,3 +170,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:var(--w
 .orbitGraphic .o1,.orbitGraphic .o3{left:6%;right:auto}
 .orbitGraphic .o2,.orbitGraphic .o4{right:6%;left:auto}
 @media(prefers-reduced-motion:reduce){.orbitGraphic .orb{animation:none}}
+
+/* Organic bubble-inspired composition: staggered labels around the central ID. */
+.orbitGraphic .orb{width:clamp(76px,27%,102px);height:38px;z-index:2;animation-delay:0s}
+.orbitGraphic .o1{top:10%;left:7%;right:auto;bottom:auto;animation-delay:-.8s}
+.orbitGraphic .o2{top:6%;right:9%;left:auto;bottom:auto;animation-delay:-2s}
+.orbitGraphic .o3{bottom:8%;left:10%;right:auto;top:auto;animation-delay:-3s}
+.orbitGraphic .o4{bottom:20%;right:4%;left:auto;top:auto;animation-delay:-1.4s}
+.orbitGraphic .orbitCore{z-index:1}
+@media(max-width:400px){.orbitGraphic .orb{width:76px;font-size:10px}.orbitGraphic .o1{left:3%}.orbitGraphic .o2{right:3%}.orbitGraphic .o3{left:5%}.orbitGraphic .o4{right:1%}}
