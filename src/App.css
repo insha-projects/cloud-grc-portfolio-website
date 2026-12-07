@@ -162,3 +162,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:var(--w
 .terminalCommands button.activeCommand:hover{background:#E0E6ED;color:#14181E}
 @media(max-width:400px){.interactiveTerminal{padding:17px}.interactiveTerminal .labWindowBody{padding:16px 11px 12px}.terminalControls{padding:12px}.terminalCommands button{padding:7px 8px}.commandOutput{min-height:145px;padding-left:8px}}
 @media(prefers-reduced-motion:reduce){.terminalCommands button:hover{translate:none}.commandOutput>div{animation:none!important}}
+
+/* Symmetric orbital labels with synchronized motion. */
+.orbitGraphic .orb{box-sizing:border-box;width:clamp(76px,27%,102px);height:38px;padding:0 5px;display:grid;place-items:center;text-align:center;animation-delay:0s}
+.orbitGraphic .o1,.orbitGraphic .o2{top:15%;bottom:auto}
+.orbitGraphic .o3,.orbitGraphic .o4{bottom:15%;top:auto}
+.orbitGraphic .o1,.orbitGraphic .o3{left:6%;right:auto}
+.orbitGraphic .o2,.orbitGraphic .o4{right:6%;left:auto}
+@media(prefers-reduced-motion:reduce){.orbitGraphic .orb{animation:none}}
