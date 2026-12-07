@@ -110,3 +110,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:var(--w
 .profileCaption{margin-top:15px;font-size:12px;color:#B6C2D0;letter-spacing:.01em}
 @keyframes statusPulse{0%,100%{box-shadow:0 0 0 0 #D7A1B055}50%{box-shadow:0 0 0 5px #D7A1B000}}
 @media(max-width:400px){.profileNote{padding:19px}.profileNote .portraitTop{font-size:9px}.profileStep{gap:10px}}
+
+/* Cloud lab terminal: a visual index of real portfolio projects. */
+.labConsole{padding:24px;overflow:hidden}
+.labConsole .portraitTop{gap:8px;align-items:center}
+.labWindow{border:1px solid #425366;border-radius:10px;background:#14181e;overflow:hidden}
+.labWindowBar{display:flex;align-items:center;justify-content:space-between;padding:11px 13px;border-bottom:1px solid #425366;background:#293542;font:11px ui-monospace,SFMono-Regular,Consolas,monospace;color:#B6C2D0}
+.windowDots{display:flex;gap:5px}.windowDots i{width:7px;height:7px;border-radius:50%;background:#65788B}.windowDots i:first-child{background:#A35068}.windowDots i:nth-child(2){background:#A8C7E7}
+.labWindowBody{padding:19px 17px;font:12px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere}
+.terminalPrompt{color:#E0E6ED;margin-top:12px}.terminalPrompt:first-child{margin-top:0}.terminalPrompt>span:first-child{color:#D7A1B0;margin-right:6px}
+.terminalOutput{color:#A8C7E7;padding-left:16px}
+.terminalFile{display:block;color:#A8C7E7;padding:3px 0 3px 16px;transition:translate .2s,color .2s;animation:arrive .45s both}.terminalFile:nth-of-type(2){animation-delay:.12s}.terminalFile:nth-of-type(3){animation-delay:.24s}.terminalFile:nth-of-type(4){animation-delay:.36s}.terminalFile span{color:#8797A9;margin-right:5px}.terminalFile:hover{translate:3px 0;color:#F5F7FA;text-decoration:underline}
+.terminalLast{display:flex;align-items:center}.terminalCursor{display:inline-block;width:8px;height:14px;background:#A8C7E7;animation:cursorBlink 1.3s step-end infinite}
+.labConsoleFooter{padding-top:20px}.labConsoleFooter h3{font-size:23px;color:#F5F7FA}.labConsoleFooter .doclink{margin-top:9px}
+@keyframes cursorBlink{50%{opacity:0}}
+@media(max-width:400px){.labConsole{padding:17px}.labWindowBody{font-size:11px;padding:15px 11px}}
