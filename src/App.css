@@ -90,3 +90,23 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:var(--w
 /* Keep the learning journal consistent with the open, aligned main sections. */
 .journal{background:transparent;border:0}
 .journal>.wrap{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Personal career snapshot: an animated three-stage pathway. */
+.profileNote{padding:25px;position:relative;overflow:hidden}
+.profileNote .portraitTop{font-size:10px;gap:8px;align-items:center;display:flex;justify-content:space-between;margin-bottom:24px;letter-spacing:.095em}
+.profileStatus{display:inline-flex;gap:6px;align-items:center;color:var(--wine-light);white-space:nowrap}
+.profileStatus i{width:6px;height:6px;border-radius:50%;background:#D7A1B0;animation:statusPulse 2.6s ease-in-out infinite}
+.profileConsole{position:relative;display:grid;gap:19px;padding:4px 0 20px}
+.profileConsole:before{content:"";position:absolute;left:16px;top:26px;bottom:48px;width:1px;background:linear-gradient(#7694B1,#7C3047)}
+.profileStep{position:relative;display:grid;grid-template-columns:34px minmax(0,1fr);gap:13px;align-items:start;animation:arrive .7s ease both}
+.profileStep:nth-child(2){animation-delay:.12s}.profileStep:nth-child(3){animation-delay:.24s}
+.stepIndex{width:34px;height:34px;display:grid;place-items:center;border:1px solid #65788B;border-radius:9px;background:#293542;color:#A8C7E7;font-size:11px;font-weight:600;letter-spacing:.05em;z-index:1}
+.profileStep:last-child .stepIndex{border-color:#A35068;color:#D7A1B0}
+.profileStep small{display:block;font-size:10px;letter-spacing:.12em;color:#B6C2D0;margin:1px 0 5px}
+.profileStep h3{font-size:clamp(16px,1.4vw,19px);line-height:1.35;margin:0 0 4px;letter-spacing:-.025em;color:#F5F7FA}
+.profileStep p{font-size:12px;line-height:1.5;margin:0;color:#B6C2D0}
+.profileFooter{display:flex;flex-wrap:wrap;gap:7px;padding-top:18px;border-top:1px solid #425366}
+.profileFooter span{border:1px solid #425366;border-radius:5px;padding:7px 9px;font-size:9px;letter-spacing:.075em;color:#C1D4E5}
+.profileCaption{margin-top:15px;font-size:12px;color:#B6C2D0;letter-spacing:.01em}
+@keyframes statusPulse{0%,100%{box-shadow:0 0 0 0 #D7A1B055}50%{box-shadow:0 0 0 5px #D7A1B000}}
+@media(max-width:400px){.profileNote{padding:19px}.profileNote .portraitTop{font-size:9px}.profileStep{gap:10px}}
