@@ -125,3 +125,22 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:var(--w
 .labConsoleFooter{padding-top:20px}.labConsoleFooter h3{font-size:23px;color:#F5F7FA}.labConsoleFooter .doclink{margin-top:9px}
 @keyframes cursorBlink{50%{opacity:0}}
 @media(max-width:400px){.labConsole{padding:17px}.labWindowBody{font-size:11px;padding:15px 11px}}
+
+/* Interactive portfolio dashboard */
+.dashboardNote{padding:24px;overflow:hidden}
+.dashboardNote .portraitTop{align-items:center;gap:8px;margin-bottom:19px}
+.dashboardGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.dashboardTile{display:flex;flex-direction:column;min-width:0;gap:5px;padding:16px;background:#14181E;border:1px solid #425366;border-radius:10px;transition:translate .22s ease,border-color .22s ease,box-shadow .22s ease,background .22s ease;animation:arrive .65s var(--tile-delay) both}
+.dashboardTileTop{display:flex;align-items:center;justify-content:space-between;color:#A8C7E7;margin-bottom:6px}
+.dashboardTileTop svg{width:22px;height:22px}.dashboardTileTop>span{font-size:12px;color:#8797A9}
+.dashboardTile strong{font-size:clamp(26px,3vw,36px);font-weight:600;color:#F5F7FA;letter-spacing:-.045em;line-height:1.1}
+.dashboardTile small{font-size:12px;color:#B6C2D0;line-height:1.45}
+.dashboardTile:hover{translate:0 -4px;border-color:#A8C7E7;box-shadow:0 8px 20px #00000040;background:#1B232D}
+.dashboardTile:hover .dashboardTileTop>span{color:#D7A1B0}
+.dashboardFooter{border-top:1px solid #425366;margin-top:19px;padding-top:16px}
+.dashboardFooter>span{font-size:10px;letter-spacing:.13em;color:#B6C2D0}
+.dashboardTags{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.dashboardTags span{border:1px solid #425366;border-radius:5px;padding:5px 10px;font-size:11px;color:#A8C7E7}
+.dashboardTags span:last-child{color:#D7A1B0;border-color:#7C3047}
+@media(max-width:400px){.dashboardNote{padding:17px}.dashboardTile{padding:12px}.dashboardGrid{gap:9px}.dashboardTile small{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.dashboardTile,.dashboardTile:hover{translate:none;animation:none!important;transition:none!important}}
