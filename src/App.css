@@ -86,3 +86,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:var(--w
 .certs .doclink{cursor:pointer}
 .certs .doclink:hover{text-decoration:underline;text-underline-offset:4px;color:#E0E6ED}
 @media(prefers-reduced-motion:reduce){.certs .case:hover{translate:none;transform:none}}
+
+/* Keep the learning journal consistent with the open, aligned main sections. */
+.journal{background:transparent;border:0}
+.journal>.wrap{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
