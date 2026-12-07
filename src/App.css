@@ -51,3 +51,15 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:var(--w
 .btn.outline:hover,.btn.outline:focus-visible,.contact .btn.outline:hover,.contact .btn.outline:focus-visible{background:#A8C7E7;color:#14181E;border-color:#A8C7E7}
 .btn.primary:hover,.btn.light:hover{background:#E0E6ED;color:#14181E;border-color:#E0E6ED}
 @media(prefers-reduced-motion:reduce){.filters button,.filters button:hover,.filters button:active{transform:none!important;transition:none!important}}
+
+/* Balanced About section: compact skill groups, aligned columns. */
+.about{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:start}
+.about .toolkit{padding:24px 26px;margin-top:0;align-self:start}
+.about .toolkit h3{margin-bottom:12px}
+.about .toolkit>div{padding:12px 0}
+.about .toolkit>div:last-child{padding-bottom:0}
+.about .toolkit h4{margin-bottom:5px;font-weight:600}
+.about .toolkit p{line-height:1.6;font-size:13px}
+.about .bioLayout{grid-template-columns:minmax(0,38%) minmax(0,1fr);gap:20px}
+.about .education{margin-top:20px}
+@media(max-width:700px){.about{grid-template-columns:1fr;gap:24px}.about .bioLayout{grid-template-columns:1fr}.about .toolkit{padding:20px}}
