@@ -43,3 +43,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:var(--w
 .contact .eyebrow,.contact p{color:var(--muted)}
 .contact .actions{margin-top:26px}
 @media(max-width:700px){.contact{padding:50px 0 30px}}
+
+/* Consistent interactive motion and accessible button contrast. */
+.filters button{transition:transform .22s ease,box-shadow .22s ease,background-color .22s ease,color .22s ease,border-color .22s ease}
+@media(hover:hover){.filters button:hover{transform:translateY(-2px);background:#344454;color:#F5F7FA;border-color:#A8C7E7;box-shadow:0 5px 14px #A8C7E71A}.filters button.selected:hover{background:#E0E6ED;color:#14181E;box-shadow:inset 0 -3px 0 var(--wine),0 5px 14px #A8C7E71A}}
+.filters button:active{transform:translateY(0)}
+.btn.outline:hover,.btn.outline:focus-visible,.contact .btn.outline:hover,.contact .btn.outline:focus-visible{background:#A8C7E7;color:#14181E;border-color:#A8C7E7}
+.btn.primary:hover,.btn.light:hover{background:#E0E6ED;color:#14181E;border-color:#E0E6ED}
+@media(prefers-reduced-motion:reduce){.filters button,.filters button:hover,.filters button:active{transform:none!important;transition:none!important}}
