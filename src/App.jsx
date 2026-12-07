@@ -73,7 +73,7 @@ const PROJECTS = [
       'Built and deployed a personal professional portfolio website using React, Tailwind CSS, GitHub, and AWS Amplify to demonstrate cloud-based hosting, continuous deployment, and professional branding.',
     tools: ['React', 'Tailwind CSS', 'GitHub', 'AWS Amplify', 'Custom Domain'],
     skills: ['Cloud hosting', 'CI/CD deployment', 'Frontend development', 'AWS deployment'],
-    link: '#',
+    link: 'https://github.com/insha-projects/cloud-grc-portfolio-website',
   },
 ]
 
@@ -120,7 +120,7 @@ function App() {
   const [menuOpen, setMenuOpen] = useState(false)
 
   return (
-    <div className="min-h-screen bg-[#0a0f1a] text-white scroll-smooth">
+    <div className="min-h-screen bg-[#0b1628] text-white">
 
       {/* ==================== NAVIGATION ==================== */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-[#0a0f1a]/90 backdrop-blur-md border-b border-slate-800">
@@ -149,6 +149,7 @@ function App() {
             className="md:hidden text-slate-300 hover:text-white p-2"
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label="Toggle menu"
+            aria-expanded={menuOpen}
           >
             {menuOpen ? (
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -181,14 +182,10 @@ function App() {
       </nav>
 
       {/* ==================== HERO ==================== */}
-      <section id="home" className="relative overflow-hidden bg-slate-800 px-4 py-24 text-white sm:px-6">
-      <div
-  className="absolute inset-0 bg-cover bg-center opacity-100"
-  style={{ backgroundImage: "url('/hero-bg.jpeg')" }}
-></div>
-
-<div className="absolute inset-0 bg-slate-800/25"></div>
-<div className="relative z-10 max-w-6xl mx-auto">
+      <section id="home" className="relative overflow-hidden bg-[#0b1628] px-4 pt-32 pb-20 sm:px-6 lg:pt-40 lg:pb-28">
+        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-br from-blue-950 via-[#0b1628] to-slate-900"></div>
+        <div className="relative max-w-6xl mx-auto grid items-center gap-12 lg:grid-cols-[1.4fr_1fr]">
+          <div>
           <p className="text-blue-400 text-sm uppercase tracking-widest mb-4">
             IT & Cloud Security Portfolio
           </p>
@@ -230,16 +227,28 @@ function App() {
               LinkedIn
             </a>
           </div>
+
+          </div>
+          <div className="relative mx-auto w-full max-w-[350px] lg:max-w-[390px]">
+            <div aria-hidden="true" className="absolute -inset-3 rounded-[2rem] border border-blue-400/25"></div>
+            <div className="relative overflow-hidden rounded-[1.5rem] border border-slate-600 bg-slate-800 shadow-2xl shadow-black/40">
+              <img src="/headshot.png" alt="Professional headshot of Insha Dosani" className="aspect-[4/5] w-full object-cover object-center" fetchPriority="high" />
+              <div className="border-t border-slate-700 bg-[#101e33] px-6 py-5">
+                <p className="font-semibold text-white">Insha Dosani</p>
+                <p className="mt-1 text-sm text-blue-300">IT Operations · Cloud Security · IAM</p>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
       {/* ==================== ABOUT ==================== */}
-      <section id="about" className="py-20 px-4 sm:px-6 bg-[#172642]">
+      <section id="about" className="scroll-mt-16 py-16 sm:py-24 px-4 sm:px-6 bg-[#101e33]">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl font-bold mb-2">About</h2>
-          <div className="w-12 h-1 bg-red-500 rounded mb-8"></div>
+          <h2 className="text-3xl sm:text-4xl font-bold tracking-tight mb-3">About</h2>
+          <div className="w-12 h-1 bg-cyan-400 rounded-full mb-10"></div>
 
-          <div className="bg-slate-800/50 border border-slate-800 rounded-2xl p-6 sm:p-8 hover:border-slate-700 transition-colors">
+          <div className="bg-slate-800/50 border border-slate-700/70 rounded-2xl p-6 sm:p-8 hover:border-slate-700 transition-colors">
             <p className="text-slate-300 leading-relaxed mb-4">
               I am an IT and cybersecurity professional focused on Cloud Security, Governance,
               Risk, and Compliance (GRC). I combine operational IT experience with a growing
@@ -261,24 +270,24 @@ function App() {
       </section>
 
       {/* ==================== EXPERIENCE ==================== */}
-      <section id="experience" className="py-20 px-4 sm:px-6 bg-[#081827]">
+      <section id="experience" className="scroll-mt-16 py-16 sm:py-24 px-4 sm:px-6 bg-[#0b1628]">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-4xl sm:text-5xl font-bold tracking-tight mb-3">Experience</h2>
-          <div className="w-12 h-1 bg-red-500 rounded mb-8"></div>
+          <div className="w-12 h-1 bg-cyan-400 rounded-full mb-10"></div>
 
           <div className="relative space-y-8 pl-7 sm:pl-12 before:absolute before:left-2 sm:before:left-4 before:top-2 before:bottom-2 before:w-px before:bg-slate-700">
             {EXPERIENCE.map((job) => (
               <div
                 key={job.title}
-                className="relative rounded-xl border border-slate-700/80 bg-slate-800/75 p-5 shadow-lg shadow-black/10 transition-colors hover:border-red-500/50 sm:p-7"
+                className="relative rounded-2xl border border-slate-700/80 bg-slate-800/75 p-5 shadow-lg shadow-black/10 transition-colors hover:border-cyan-400/50 sm:p-7"
               >
-                <span className="absolute -left-[2.05rem] top-7 h-3 w-3 rounded-full border-2 border-[#081827] bg-red-500 shadow-[0_0_0_3px_rgba(239,68,68,0.2)] sm:-left-[2.55rem]" aria-hidden="true"></span>
+                <span className="absolute -left-[2.05rem] top-7 h-3 w-3 rounded-full border-2 border-[#0b1628] bg-cyan-400 shadow-[0_0_0_3px_rgba(34,211,238,0.2)] sm:-left-[2.55rem]" aria-hidden="true"></span>
                 <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-6">
                   <div>
                     <h3 className="text-xl font-semibold text-white sm:text-2xl">{job.title}</h3>
-                    <p className="mt-1 text-sm font-medium text-red-400">{job.company}</p>
+                    <p className="mt-1 text-sm font-medium text-cyan-300">{job.company}</p>
                   </div>
-                  <span className="w-fit rounded-full border border-red-500/30 bg-red-500/10 px-3 py-1 text-xs font-medium text-red-300 sm:shrink-0">
+                  <span className="w-fit rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1 text-xs font-medium text-cyan-200 sm:shrink-0">
                     {job.date}
                   </span>
                 </div>
@@ -297,10 +306,10 @@ function App() {
       </section>
 
       {/* ==================== PROJECTS ==================== */}
-      <section id="projects" className="py-20 px-4 sm:px-6 bg-[#172642]">
+      <section id="projects" className="scroll-mt-16 py-16 sm:py-24 px-4 sm:px-6 bg-[#101e33]">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl font-bold mb-2">Projects</h2>
-          <div className="w-12 h-1 bg-red-500 rounded mb-8"></div>
+          <h2 className="text-3xl sm:text-4xl font-bold tracking-tight mb-3">Projects</h2>
+          <div className="w-12 h-1 bg-cyan-400 rounded-full mb-10"></div>
 
           <div className="grid gap-6 sm:grid-cols-2">
           {PROJECTS.map((project) => (
@@ -309,7 +318,7 @@ function App() {
     href={project.link}
     target="_blank"
     rel="noreferrer"
-    className="rounded-2xl border border-slate-800 bg-slate-800/70 p-8 transition hover:-translate-y-1 hover:border-blue-500/60 hover:bg-slate-800"
+    className="rounded-2xl border border-slate-700/70 bg-slate-800/50 p-8 transition hover:-translate-y-1 hover:border-blue-500/60 hover:bg-slate-800"
   >
     <h3 className="text-xl font-semibold text-white">
       {project.title}
@@ -330,6 +339,10 @@ function App() {
       ))}
     </div>
 
+    <div className="mt-5 border-t border-slate-700/70 pt-4">
+      <p className="text-xs uppercase tracking-wider text-slate-400">Skills demonstrated</p>
+      <p className="mt-2 text-sm leading-relaxed text-slate-300">{project.skills.join(" · ")}</p>
+    </div>
     <p className="mt-5 text-sm font-medium text-blue-400">
       View Project →
     </p>
@@ -340,18 +353,18 @@ function App() {
       </section>
 
       {/* ==================== SKILLS ==================== */}
-      <section id="skills" className="py-20 px-4 sm:px-6 bg-[#081827]">
+      <section id="skills" className="scroll-mt-16 py-16 sm:py-24 px-4 sm:px-6 bg-[#0b1628]">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl font-bold mb-2">Skills</h2>
-          <div className="w-12 h-1 bg-red-500 rounded mb-8"></div>
+          <h2 className="text-3xl sm:text-4xl font-bold tracking-tight mb-3">Skills</h2>
+          <div className="w-12 h-1 bg-cyan-400 rounded-full mb-10"></div>
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {SKILLS.map((skillGroup) => (
               <div
                 key={skillGroup.group}
-                className="bg-slate-800/50 border border-slate-800 rounded-2xl p-6 hover:border-slate-700 transition-colors"
+                className="bg-slate-800/50 border border-slate-700/70 rounded-2xl p-6 hover:border-slate-700 transition-colors"
               >
-                <h3 className="text-lg font-semibold text-violet-400 mb-4">{skillGroup.group}</h3>
+                <h3 className="text-lg font-semibold text-cyan-300 mb-4">{skillGroup.group}</h3>
                 <ul className="space-y-2">
                   {skillGroup.items.map((skill) => (
                     <li key={skill} className="text-slate-300 text-sm">
@@ -366,10 +379,10 @@ function App() {
       </section>
 
       {/* ==================== CERTIFICATIONS ==================== */}
-      <section id="certifications" className="py-20 px-4 sm:px-6 bg-[#172642]">
+      <section id="certifications" className="scroll-mt-16 py-16 sm:py-24 px-4 sm:px-6 bg-[#101e33]">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl font-bold mb-2">Certifications</h2>
-          <div className="w-12 h-1 bg-red-500 rounded mb-8"></div>
+          <h2 className="text-3xl sm:text-4xl font-bold tracking-tight mb-3">Certifications</h2>
+          <div className="w-12 h-1 bg-cyan-400 rounded-full mb-10"></div>
 
           <div className="grid gap-4 sm:grid-cols-3">
           {CERTIFICATIONS.map((cert) => (
@@ -378,7 +391,7 @@ function App() {
                 href={cert.link}
                 target="_blank"
                 rel="noreferrer"
-                className="rounded-2xl border border-slate-800 bg-slate-800/70 p-6 transition hover:-translate-y-1 hover:border-blue-500/60 hover:bg-slate-800"
+                className="rounded-2xl border border-slate-700/70 bg-slate-800/50 p-6 transition hover:-translate-y-1 hover:border-blue-500/60 hover:bg-slate-800"
               >
             <p className="text-lg font-semibold text-white">{cert.name}</p>
             <p className="mt-2 text-sm text-slate-400">{cert.issuer}</p>
@@ -390,10 +403,10 @@ function App() {
       </section>
 
       {/* ==================== RESUME ==================== */}
-      <section id="resume" className="py-20 px-4 sm:px-6 bg-[#081827]">
+      <section id="resume" className="scroll-mt-16 py-16 sm:py-24 px-4 sm:px-6 bg-[#0b1628]">
         <div className="max-w-6xl mx-auto text-center">
-          <h2 className="text-3xl font-bold mb-2">Resume</h2>
-          <div className="w-12 h-1 bg-red-500 rounded mb-8 mx-auto"></div>
+          <h2 className="text-3xl sm:text-4xl font-bold tracking-tight mb-3">Resume</h2>
+          <div className="w-12 h-1 bg-cyan-400 rounded-full mb-10 mx-auto"></div>
 
           <p className="text-slate-300 mb-8 max-w-xl mx-auto">
             Download my resume for a detailed overview of my education, experience,
@@ -410,15 +423,15 @@ function App() {
       </section>
 
       {/* ==================== CONTACT ==================== */}
-      <section id="contact" className="py-20 px-4 sm:px-6 bg-[#172642]">
+      <section id="contact" className="scroll-mt-16 py-16 sm:py-24 px-4 sm:px-6 bg-[#101e33]">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl font-bold mb-2">Contact</h2>
-          <div className="w-12 h-1 bg-red-500 rounded mb-8"></div>
+          <h2 className="text-3xl sm:text-4xl font-bold tracking-tight mb-3">Contact</h2>
+          <div className="w-12 h-1 bg-cyan-400 rounded-full mb-10"></div>
 
           <div className="grid gap-4 sm:grid-cols-3">
             <a
               href={LINKS.email}
-              className="bg-slate-800/50 border border-slate-800 rounded-2xl p-6 text-center hover:border-blue-500/40 transition-colors group"
+              className="bg-slate-800/50 border border-slate-700/70 rounded-2xl p-6 text-center hover:border-blue-500/40 transition-colors group"
             >
               <p className="text-blue-400 text-sm mb-2">Email</p>
               <p className="text-slate-300 group-hover:text-white transition-colors">
@@ -429,7 +442,7 @@ function App() {
               href={LINKS.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-slate-800/50 border border-slate-800 rounded-2xl p-6 text-center hover:border-blue-500/40 transition-colors group"
+              className="bg-slate-800/50 border border-slate-700/70 rounded-2xl p-6 text-center hover:border-blue-500/40 transition-colors group"
             >
               <p className="text-blue-400 text-sm mb-2">LinkedIn</p>
               <p className="text-slate-300 group-hover:text-white transition-colors">
@@ -440,7 +453,7 @@ function App() {
               href={LINKS.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-slate-800/50 border border-slate-800 rounded-2xl p-6 text-center hover:border-blue-500/40 transition-colors group"
+              className="bg-slate-800/50 border border-slate-700/70 rounded-2xl p-6 text-center hover:border-blue-500/40 transition-colors group"
             >
               <p className="text-blue-400 text-sm mb-2">GitHub</p>
               <p className="text-slate-300 group-hover:text-white transition-colors">
@@ -452,10 +465,10 @@ function App() {
       </section>
 
       {/* ==================== FOOTER ==================== */}
-      <footer className="py-8 px-4 sm:px-6 border-t border-slate-800 bg-[#081827]">
+      <footer className="py-8 px-4 sm:px-6 border-t border-slate-800 bg-[#0b1628]">
         <div className="max-w-6xl mx-auto text-center">
           <p className="text-slate-400 text-sm">
-            Built with React, Tailwind CSS, GitHub, and AWS Amplify. 
+            Built with React, Tailwind CSS, and GitHub. Originally hosted on AWS Amplify; currently deployed on Vercel. 
           </p>
           <p className="text-slate-500 text-sm mt-2">
             © {new Date().getFullYear()} Insha Dosani. All rights reserved.
