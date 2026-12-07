@@ -21,3 +21,18 @@
 .btn.outline{color:#E0E6ED}
 .mobile{color:#F5F7FA}
 .heroNote{border:1px solid #536578}
+
+/* A restrained wine-red accent, inspired by the portrait wardrobe. */
+:root{--wine:#7C3047;--wine-light:#D7A1B0}
+.hero h1 .rust,.contact h2 .rust{color:var(--wine-light)}
+.eyebrow i,.readingProgress{background:#A35068}
+.logo span{color:var(--wine)}
+.heroNote{border-bottom:3px solid var(--wine)}
+.heroNote .portraitTop span:last-child{color:var(--wine-light)}
+.bioPortrait img{outline:2px solid #7C304799;outline-offset:4px}
+.featured{border-top:3px solid var(--wine)}
+.featured .caseTop span:last-child{color:var(--wine-light)}
+.job .rust{color:var(--wine-light)}
+.filters button.selected{box-shadow:inset 0 -3px 0 var(--wine)}
+.contact{border-left:4px solid var(--wine)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:var(--wine-light)}
